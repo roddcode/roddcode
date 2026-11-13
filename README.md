@@ -2,30 +2,21 @@
   <code>Lima, PE</code>
 </div>
 
-### Alejandro Alvarado
+# Hey, I'm roddcode 👋
 
-Fullstack Engineer & AI Systems. ex-Movistar (WPP).
+I'm a developer from Peru. I build things for the web, mostly with C#/.NET, TypeScript, and PostgreSQL. Lately, I've been spending a lot of time working with AI agents.
 
-**The LLM assists. The database decides.**
+I write a lot of code with AI. The tricky part is still figuring out what happens when things go wrong. Retries, concurrency, old APIs, and assumptions that seemed perfectly reasonable until production proved otherwise.
 
----
+I've shipped software that people use. I've also spent months building things nobody wanted to buy. I learned quite a bit from both, though I'd rather not repeat the second one.
 
-**Now**
+## Some things I've put out there
 
-- [exactly-once](https://github.com/roddcode/exactly-once) — domain-checked commits for AI agent actions. Propose / commit / get over PostgreSQL. MIT.
-- [reactive-fsm](https://npmjs.com/package/reactive-fsm) — deterministic agent control library. MIT. 86 tests. 5 adapters.
-- [Soff.ia](https://roddcode.com/#casos) — AI system for clinics in production. 14-state FSM. Zero double-bookings. 24/7.
+- [**reactive-fsm**](https://github.com/roddcode/reactive-fsm): State machines and tool control for AI agents.
+- [**exactly-once**](https://github.com/roddcode/exactly-once): Transactional operations and idempotency with PostgreSQL.
 
-**Before**
-
-- VML (WPP) for Movistar (Telefónica) — built METEOR CRM, replaced InConcert, cut process time 53%.
-
-**Writing**
-
-- Architecture essays on deterministic AI, resilience, and production systems. [roddcode.com](https://roddcode.com)
+If something breaks, or you think there's a better way to do it, feel free to open an issue.
 
 ---
 
-> "Build systems where the LLM is not the CEO of your database."
-
-**[roddcode.com](https://roddcode.com)**   •   **[LinkedIn](https://linkedin.com/in/alejandro-alvarado-roddcode)**   •   **[Email](mailto:roddcode.dev@gmail.com)**
+[Website](https://roddcode.com) · [LinkedIn](https://www.linkedin.com/in/alejandro-alvarado-roddcode/)
