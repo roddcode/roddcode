@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="168" viewBox="0 0 840 168" fill="none">
+  <defs>
+    <pattern id="grid-dark" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#596E98" fill-opacity="0.22" />
+    </pattern>
+  </defs>
+
+  <rect x="1" y="1" width="838" height="166" rx="12" fill="#161922" stroke="#262C3D" stroke-width="1.5" />
+  <rect x="1" y="1" width="838" height="166" rx="12" fill="url(#grid-dark)" />
+
+  <!-- Left: identity -->
+  <circle cx="49" cy="42" r="3.5" fill="#D5EDAB" />
+  <text x="62" y="46" fill="#7D91B8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" letter-spacing="1.4">LIMA, PE  //  PUBLIC WORKSHOP</text>
+
+  <text x="44" y="100" fill="#E8E6EF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="42" font-weight="700" letter-spacing="-1.2">roddcode<tspan fill="#B8A4E7">.</tspan></text>
+
+  <text x="44" y="130" fill="#A6AEC2" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14">Always curious. Usually building.</text>
+
+  <!-- Right: geometric convergence motif (many attempts -> gate -> one commit) -->
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 580 48 C 618 48, 622 72, 654 72" stroke="#596E98" stroke-width="1.6" />
+    <path d="M 580 84 L 654 84" stroke="#B8A4E7" stroke-width="1.8" />
+    <path d="M 580 120 C 618 120, 622 96, 654 96" stroke="#596E98" stroke-width="1.6" />
+
+    <circle cx="574" cy="48" r="5" fill="#161922" stroke="#596E98" stroke-width="1.6" />
+    <circle cx="574" cy="84" r="5" fill="#161922" stroke="#B8A4E7" stroke-width="1.8" />
+    <circle cx="574" cy="120" r="5" fill="#161922" stroke="#596E98" stroke-width="1.6" />
+
+    <rect x="654" y="58" width="54" height="52" rx="9" fill="#1D2230" stroke="#B8A4E7" stroke-width="1.8" />
+    <path d="M 671 84 L 679 92 L 693 76" stroke="#D5EDAB" stroke-width="2.2" />
+
+    <path d="M 708 84 L 768 84" stroke="#D5EDAB" stroke-width="1.8" />
+    <circle cx="776" cy="84" r="7" fill="#1D2230" stroke="#D5EDAB" stroke-width="2" />
+    <circle cx="776" cy="84" r="2.5" fill="#D5EDAB" />
+  </g>
+
+  <text x="675" y="140" text-anchor="middle" fill="#7D91B8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" letter-spacing="1.2">PROPOSE &#8594; GATE &#8594; COMMIT</text>
+</svg>
