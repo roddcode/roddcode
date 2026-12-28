@@ -1,0 +1,23 @@
+[
+  {
+    "name": "SoffIA",
+    "link": "https://www.roddcode.com/en/work/soffia",
+    "image": "soffia",
+    "say": "Books clinic visits over WhatsApp. The model talks, the database decides.",
+    "open": "Read the case"
+  },
+  {
+    "name": "pi-antigravity-native",
+    "link": "https://github.com/roddcode/pi-antigravity-native",
+    "image": "pi-antigravity-native",
+    "say": "Gemini and Claude inside Pi and Gentle Shell, with the Google plan you already have.",
+    "open": "See the code"
+  },
+  {
+    "name": "Two patients, one hour",
+    "link": "https://github.com/roddcode/roddcode-page/tree/main/experiments/booking-race",
+    "image": "two-patients-one-slot",
+    "say": "20 connections fight over 200 slots. Two common fixes still double-book.",
+    "open": "Run it yourself"
+  }
+]
