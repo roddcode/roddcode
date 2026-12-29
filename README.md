@@ -47,4 +47,4 @@ Merged in other people's projects: a fix in [Gentle Shell](https://github.com/Ge
 <img src="./assets/moon.svg" width="48" align="left" alt="">
 
 Tonight the Moon over Lima is <!-- moon -->at last quarter<!-- /moon -->. You're seeing it 1.3 seconds late.<br>
-<sub>Last thing I wrote: <!-- writing -->[AI answers too well](https://www.roddcode.com/en/writing/ai-answers-too-well)<!-- /writing --></sub>
+<sub>Last thing I wrote: <!-- writing -->[Cancelling early cost me the whole prompt cache](https://www.roddcode.com/en/writing/gemini-prompt-cache-cancelled-turn)<!-- /writing --></sub>
