@@ -75,22 +75,35 @@ const plain = (text) =>
     .replace(/&amp;/g, "&")
     .replace(/[<>[\]]/g, "")
     .trim();
-export const items = (xml, count = 1) =>
-  [...xml.matchAll(/<item>([\s\S]*?)<\/item>/g)]
-    .map(([, item]) => {
+export const items = (xml, count = 1) => {
+  const out = [];
+  for (const [, body] of xml.matchAll(/<item>([\s\S]*?)<\/item>/g)) {
+    try {
       const read = (tag) =>
-        plain(item.match(new RegExp(`<${tag}[^>]*>([\\s\\S]*?)</${tag}>`))[1]);
-      return { title: read("title"), link: read("link") };
-    })
-    // Only links to the site itself ever reach the profile.
-    .filter(({ link }) => /^https:\/\/(www\.)?roddcode\.com\/\S+$/.test(link))
-    .slice(0, count);
+        plain(body.match(new RegExp(`<${tag}[^>]*>([\\s\\S]*?)</${tag}>`))[1]);
+      const title = read("title");
+      const link = read("link");
+      // Only well-formed links to the site itself ever reach the profile.
+      // The anchor must end cleanly: no stray parentheses that break markdown.
+      if (/^https:\/\/(www\.)?roddcode\.com\/[a-zA-Z0-9/_-]+$/.test(link))
+        out.push({ title, link });
+    } catch {
+      // A malformed item is skipped, not fatal.
+    }
+    if (out.length >= count) break;
+  }
+  return out;
+};
 
 const picture = (file, width, alt) =>
   `<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/${file.replace("*", "night")}"><img src="./assets/${file.replace("*", "day")}" width="${width}" alt="${alt}"></picture>`;
 /** Three, on purpose: a fourth has to take somebody's place. */
 export function cards(picks) {
   if (picks.length !== 3) throw new Error("picks.json holds exactly three");
+  for (const p of picks)
+    for (const k of ["name", "link", "image", "say", "open"])
+      if (typeof p[k] !== "string" || !p[k])
+        throw new Error(`picks.json: missing ${k} in ${JSON.stringify(p)}`);
   const card = (p) =>
     `<a href="${p.link}">${picture(`${p.image}-*.webp`, 264, `${p.name}. ${p.say} ${p.open}.`)}</a>`;
   return `\n<p>\n${picks.map(card).join("\n")}\n</p>\n`;

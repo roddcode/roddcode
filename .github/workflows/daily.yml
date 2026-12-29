@@ -9,6 +9,9 @@ on:
     paths: [picks.json]
 permissions:
   contents: write
+concurrency:
+  group: daily-update
+  cancel-in-progress: true
 jobs:
   update:
     runs-on: ubuntu-latest
@@ -23,5 +26,6 @@ jobs:
           git diff --quiet && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git pull --rebase --quiet || true
           git commit -am "chore: tonight's moon"
           git push
