@@ -14,10 +14,10 @@
     "open": "See the code"
   },
   {
-    "name": "Two patients, one hour",
-    "link": "https://github.com/roddcode/roddcode-page/tree/main/experiments/booking-race",
-    "image": "two-patients-one-slot",
-    "say": "20 connections fight over 200 slots. Two common fixes still double-book.",
+    "name": "Payment Reconciliation",
+    "link": "https://github.com/roddcode/payment-reconciliation",
+    "image": "payment-reconciliation",
+    "say": "Two alerts. Two deposits. Ten soles each. Which alert goes with which deposit?",
     "open": "Run it yourself"
   }
 ]

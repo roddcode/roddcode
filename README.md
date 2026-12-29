@@ -14,7 +14,7 @@ I also write about rice, God and databases. Not always in that order.
 <p>
 <a href="https://www.roddcode.com/en/work/soffia"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/soffia-night.webp"><img src="./assets/soffia-day.webp" width="264" alt="SoffIA. Books clinic visits over WhatsApp. The model talks, the database decides. Read the case."></picture></a>
 <a href="https://github.com/roddcode/pi-antigravity-native"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/pi-antigravity-native-night.webp"><img src="./assets/pi-antigravity-native-day.webp" width="264" alt="pi-antigravity-native. Gemini and Claude inside Pi and Gentle Shell, with the Google plan you already have. See the code."></picture></a>
-<a href="https://github.com/roddcode/roddcode-page/tree/main/experiments/booking-race"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/two-patients-one-slot-night.webp"><img src="./assets/two-patients-one-slot-day.webp" width="264" alt="Two patients, one hour. 20 connections fight over 200 slots. Two common fixes still double-book. Run it yourself."></picture></a>
+<a href="https://github.com/roddcode/payment-reconciliation"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/payment-reconciliation-night.webp"><img src="./assets/payment-reconciliation-day.webp" width="264" alt="Payment Reconciliation. Two alerts. Two deposits. Ten soles each. Which alert goes with which deposit? Run it yourself."></picture></a>
 </p>
 <!-- /picks -->
 
